@@ -158,5 +158,25 @@
     "GameName": "Zenless Zone Zero",
     "GameRegion": "Bilibili",
     "PresetConfigVersion": "3.2.0"
+  },
+  {
+    "LastUpdated": 20261205205947,
+    "MetadataPath": "config_PPGlobal.json",
+    "MetadataType": "PresetConfigV2",
+    "MetadataInclude": true,
+    "GameName": "Petit Planet",
+    "GameRegion": "Global",
+    "PresetConfigVersion": "3.2.0",
+    "MinimumVersionRequired": "1.84.10"
+  },
+  {
+    "LastUpdated": 20261205232649,
+    "MetadataPath": "config_PPCN.json",
+    "MetadataType": "PresetConfigV2",
+    "MetadataInclude": true,
+    "GameName": "Petit Planet",
+    "GameRegion": "Mainland China",
+    "PresetConfigVersion": "3.2.0",
+    "MinimumVersionRequired": "1.84.10"
   }
 ]

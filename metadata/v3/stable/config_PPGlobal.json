@@ -1,0 +1,110 @@
+{
+  "ProfileName": "PPGlobal",
+  "LauncherType": "HoYoPlay",
+  "GameChannel": "Stable",
+  "IsExperimental": false,
+  "ZoneName": "Global",
+  "ZoneFullname": "Petit Planet (Global)",
+  "ZoneDescription": "Petit Planet is a cozy galactic life sim that's free to download across platforms.",
+  "ZoneURL": "https://planet.hoyoverse.com/en-us/home",
+  "ZoneLogoURL": "metadata/game_logos/logo_planet.png",
+  "ZonePosterURL": "metadata/game_posters/poster_planet.png",
+  "InstallRegistryLocation": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\HYP_1_0_global",
+  "DefaultGameLocation": "C:\\Program Files\\HoYoPlay\\games\\Petit Planet Game",
+  "ConfigRegistryLocation": "Software\\miHoYo\\PetitPlanet",
+  "FallbackLanguage": "en",
+  "GameDirectoryName": "Petit Planet Game",
+  "GameExecutableName": "PetitPlanet.exe",
+  "GameType": "PetitPlanet",
+  "VendorType": "miHoYo",
+  "LauncherID": 0,
+  "ChannelID": 1,
+  "SubChannelID": 0,
+  "IsHideSocMedDesc": false,
+  "LauncherSpriteURLMultiLang": true,
+  "LauncherSpriteURLMultiLangFallback": "en-us",
+  "LauncherSpriteURL": "Q29sbGFwc2UBAQAAAAAAAGcAAAAAAAAAfwAAAAAAAACL267IswSyqwpu7nrkByil4oLbm6x6RNPU707HN68g5zn5DC5HZiQsZ7cZh2IvBbI8wxYozcQC8HaHZCPumNt36qZMzOGdltbKWB6ItlifBC+FNHC1Ok6V6gMQPMF5I2uuK+JsNht0lZrVJFm5eSnNqjW3U4sfkzaDZ19n6b87NA==",
+  "LauncherCPSType": "Q29sbGFwc2UBAQAAAAAAABEAAAAAAAAADQAAAAAAAAAy/nCURLIpRmknLeC3MTfTWz7210uV/G7u0Iq4VVrclPn/X/5rsU1G8AiROE5ijjhtO2Wyj5r38DS+qSctNtpFjgb8H/krFdak0lmf18AbFRT128Zzq1nmgdGjejucIOnUm6t6XgIcW2EcKBLluGUvr+4H393xviCj86hBjv7ztQ==",
+  "LauncherNewsURL": "Q29sbGFwc2UBAQAAAAAAAGMAAAAAAAAAegAAAAAAAAAHW5ssk/HIUm88mbwJEXPiC2sqT6lN3RylpSxZQE9xdQ0wrUEkrhLe6DxlJ3Bx7pOVKf8Yc09s1Bt6SJ0/Pdg11T4BKd7y7d6rc3tzdQeKWImpkBhXfPdz6LEF2q0YLKYpLecbRCVRFoC48mZelnNjr+r7t+gkuHBhTU7NQjGkLw==",
+  "LauncherResourceURL": "Q29sbGFwc2UBAQAAAAAAAGAAAAAAAAAAcQAAAAAAAABdrB07IFWIrxIU82QEA8t65kdIWSTMvMik2jaUZvs4Dh1B4qp07a6SOjM1AKU6z0LyElqZs1R+6mAI/gQqZBNmZnnxtP+rOc9NOO44RnzmAxlEbs7KGfXqtoBuPjBVAlsW3WPBnasZhKbMFHzUyH8tQ/MJNxDyx+UF1M+b+yUrRg==",
+  "LauncherResourceChunksURL": {
+    "MainBranchMatchingField": "game",
+    "BranchUrl": "Q29sbGFwc2UBAQAAAAAAAGUAAAAAAAAAcQAAAAAAAABBnIw7CmzNqIwzLJKW7jW9fC+24fdDDutJca1g9UVY2DP4aqH7w2MuKz0vRIVhP4j4nJgSuwoPrpLX7wVSm5ax1630WCrbCebe1spUtia0ri/Ccf1qwjPbYRloiI9SKIyYVcr71BRH1VikX0WF2Wi8k2vRo7IIUzNZIhxhLNEvPw==",
+    "MainUrl": "Q29sbGFwc2UBAQAAAAAAAGYAAAAAAAAAfgAAAAAAAABD1e4ACjfC9vCeYA8GdyccdSMa0YTiuzDsDkiX7CCqRmaS+PasMunieCeJpx0N179maJKZRoJhhuArfz70R1lWDxIsw4Q0iXzLiBjiXcRA2BnFpTHGF6HD2wHfZfGpMxy7Lt7LB/qLLz7XIUnoCtw4mjRbqShOKbGtJ6lIZ+W/qA==",
+    "PreloadUrl": "Q29sbGFwc2UBAQAAAAAAAG8AAAAAAAAAhQAAAAAAAAAcGKiypOvD5rD2LlwG7UraL55apyFXnC/q8V1J1RGyG4eExuomhgc7LPLGEuz3r1KEOhcY6+8Z+AYDkflSR8qL4YdIm9ZM81b9SH+vwpEcW0zMMA2/cD8zKs+296tMnAiyRpgrF6jbsbSoONO1rrWNDUpSp7GaF4jNorRdho1Lyg==",
+    "PatchUrl": "Q29sbGFwc2UBAQAAAAAAAHQAAAAAAAAAgwAAAAAAAAAOVqLvxOgTsbHVGlDtkSmjZ/RLjnlOKCPWLdpZhmK/SVksVONA0okBZxHw5KgnU2wzDfJcA5YSkfuKt5BIe9epnBW6zSjZHgdjv3SaRgDsjBPpOJhxfqhZupBLLAAWeZmHem9lXqx+xAqAEAHObfzwSAutDlfxOZWNxYGcsLLfEw==",
+    "ExcludeMatchingFieldMain": [],
+    "ExcludeMatchingFieldPreload": [],
+    "ExcludeMatchingFieldPatch": [],
+    "ExcludeMatchingFieldUpdate": []
+  },
+  "LauncherPluginURL": "Q29sbGFwc2UBAQAAAAAAAGEAAAAAAAAAcAAAAAAAAABWIRpu2BD6fiQGPCXSmUbFVMiRfn3kwkGLPHTIfTkAE4AW7umcEjlVxHcdJqE2BzXadPQwGqqH8qlYeUMEUkOPoEfzu16CynIzw+MwJ/n99BYGFl9yE6oGdw7ogzHtLEwuGR52J+2w3XJls/WZuz1FrC9lCZU9U+J1aBCoqCew+g==",
+  "LauncherBizName": "Q29sbGFwc2UBAQAAAAAAAA4AAAAAAAAACgAAAAAAAAAlHYJKCbmj9flEc+HjfvFaczKzeTgrAsHgpVX++9FkmRk5j4CMxijPrZk6cMG0f+PKRAQmNqAOTf7k4nvAmfGsNtaLA/7PKnX6Bbk2C1DQRAUUwORUpXAupvaEq3jiwIkUDLGPq/MqT2+GIXiL8ozRuvO5WYf5SCV3ZDAaLU64Aw==",
+  "LauncherId": "Q29sbGFwc2UBAQAAAAAAAA4AAAAAAAAACgAAAAAAAAA1HUS/OVxndRD7XwWOaC3zhDaVOFlQl8Tg8m9f/MF4IjLL6KB7kAzvMlI7XkkoaIq8XLxOfOrNCMTjvWoVf4G4ySsY7x0q1Qf2/iWZ/kO/wsGclOwOcE8ZcV+Pn8NJB21J8FMHgmI/wBqYvrdUFvM9KEfeMG/bwIbIJCLa7McNDw==",
+  "LauncherGameId": "Q29sbGFwc2UBAQAAAAAAAA4AAAAAAAAACgAAAAAAAACrytUqYqaR+rakl4PojFFR5Twuf172Xmj1Vx0TpvA3SL6r/PoYvIKzlNQvSixVhFJ35mp1fjbPltr0LVOWAqvW9/UuJcN5np3LHUdgkcNhO3/33AmTaX9jRuNzrVtUOTt7bPkn68BilBt9mY7E4CkxsLQrjILVmp4+XlHIG5nI7w==",
+  "IsPluginUpdateEnabled": false,
+  "IsWpfUpdateEnabled": false,
+  "IsRepairEnabled": false,
+  "IsCacheUpdateEnabled": false,
+  "InternalGameNameFolder": "Petit Planet",
+  "InternalGameNameInConfig": "PetitPlanet",
+  "ZoneSteamAssets": {
+    "Logo": {
+      "URL": "metadata/game_logos/logo_planet.png",
+      "MD5": "90075b80bf6e59bb3a01212347112e4e"
+    },
+    "Hero": {
+      "URL": "metadata/steam_assets/game_heroes/hero_planet.png",
+      "MD5": "0ce7810806776d3a298364f8324fddb0"
+    },
+    "Banner": {
+      "URL": "metadata/steam_assets/game_banners/banner_planet.png",
+      "MD5": "017b467cbcbd3aa9c0fe94677d25772d"
+    },
+    "Preview": {
+      "URL": "metadata/steam_assets/game_previews/preview_planet.png",
+      "MD5": "dcdc4c9a3148167f8711cf8a78362fc6"
+    }
+  },
+  "GameInstallFileInfo": {
+    "GameDataFolderName": "PetitPlanet_Data",
+    "FilesToDelete": [
+      ".+.sys",
+      "baselib.dll",
+      "GameAssembly.dll",
+      "UnityPlayer.dll",
+      "config.ini",
+      "GFSDK_Aftermath_Lib.x64.dll",
+      "mhypbase.dll",
+      "nvngx_dlss.dll",
+      "PetitPlanet.exe",
+      "projectpbase.dll",
+      "UnityCrashHandler64.exe",
+      "VMProtectSDK64.dll"
+    ],
+    "FoldersToDelete": [
+      "PetitPlanet_Data"
+    ],
+    "FoldersToKeepInData": [
+      "PhotoAlbum"
+    ],
+    "FilesCleanupIgnoreList": [
+      "^config.ini$",
+      "^PhotoAlbum",
+      "^pkg_version$",
+      ".+?_Data.+?Persistent.+?(audio_(lang_.*|revision$)|base_res.+|ChannelName$|.+?config$|data_.*|ScriptVersion$|DownloadPref$|PatchDone$|res_(revision|version).*|silence.*|test_file$|text_lang$|AssetBundles.*00)",
+      ".+?_Data.+?Cache.*",
+      ".+?_Data.+?StreamingAssets.+?ctable"
+    ],
+    "CacheUpdateUnusedFilesIgnoreList": []
+  },
+  "ApiGeneralUserAgent": "Mozilla/5.0",
+  "ApiResourceUserAgent": "HYPContainer/1.10.1.283 (windows {0})",
+  "ApiResourceAdditionalHeaders": {
+    "sec-ch-ua": "\"Chromium\";v=\"109\"",
+    "x-rpc-client_version": "1.10.1.283",
+    "sec-ch-ua-mobile": "?0",
+    "sec-ch-ua-platform": "\"Windows\""
+  },
+  "Hash": 1794506736894758209
+}
