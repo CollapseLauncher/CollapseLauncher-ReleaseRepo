@@ -1,5 +1,42 @@
 ![UpdateIsAvailable-Campaign-Columbina](https://github.com/user-attachments/assets/e7043018-4d49-48f2-adf1-3c846fd3c3e4)
 
+# Preview 1.84.10 (Codename: Columbina) - What's new?
+## **[New]** Adding Support for New Title: Petit Planet
+We welcomed HoYo's new "Cozy galactic Life Simulation" game called Petit Planet, released on December 4th 2026. You can now download and play this game through Collapse Launcher.
+
+Although, the game unfortunately won't be shipped with this release, however, we are planning to bring this game to Collapse via Metadata Update on December 6th 2026. Therefore, the following regions will be supported by Collapse:
+- Global
+- Mainland China
+
+Unfortunately, due to the state of how the game launched, the Google Play Server version will not be available. Though, Bilibili server version will be added later on so..., stay tuned!
+
+<img width="1500" height="500" alt="image" src="https://github.com/user-attachments/assets/68216e25-83d2-40ae-9813-aa8ac22a61ca" />
+
+## **[New]** Asynchronous Direct3D Video Background Renderer Option, by @neon-nyan
+We are adding Asynchronous Direct3D Swap-chain Renderer for rendering the Video Background. Swap-chain works by swapping the rendering buffer while frames being drawn and then displaying the drawn frames directly to your window. This renderer can be run outside of the UI Thread completely, thus greatly reducing stutters and frame skips while you're navigating through the UI.
+
+However, some XAML-composite effects like Acrylic Effects used broadly by the UI might not work while this renderer is used. We recommend you to turn off the "Use Acrylic Blur Effect" option while using this renderer.
+
+<img width="305" height="154" alt="image" src="https://github.com/user-attachments/assets/41a89c1b-9a12-4cd1-bbc5-48579105028b" />
+
+## **[Imp]** Removing Legacy ZIP API for New Game Installation/Update, by @neon-nyan 
+Collapse has been shipping this method of installation since before HoYoPlay and Sophon era. Before that, each games has its own launcher and also come with Zip-based package files. Since HoYoPlay became a thing, Zip-based packages are left behind and becoming obsolete overtime. Since HoYo no longer provides the endpoint to allow the installation via Zip-based packages and it no longer works, which causing some Collapse functionalities went broken, we decided to completely get rid out of it.
+
+However, the options to disable Sophon on the App Settings still exist. But, you might expect that it won't do any effect since any Zip-based packages functions are no longer exists. This option will be removed in the future release of Collapse later.
+
+# Other Notable Changes
+- **[Imp]** [Disable FoldIdenticalMethodBodies](https://github.com/CollapseLauncher/Collapse/commit/2f7e47179fa0b843990021ee0aa403bc6753d936) to greatly reduce compilation time, by @neon-nyan 
+- **[Imp]** Performance Improvements on Image Background Features
+  - [Fix memory leak due to double loading](https://github.com/CollapseLauncher/Collapse/commit/f575ffa9ea6456cac38f4a795f312375e3eb9672)
+  - [Use single storyboard on transition](https://github.com/CollapseLauncher/Collapse/commit/e3e9df49a68ab2d95fb989d2a98f9c9f3a2c4ff9)
+- **[Fix]** [Skip scans when the game is not installed](https://github.com/CollapseLauncher/Collapse/commit/584c2fd845b79d30c89f354ce7e66a9f0bc4d66c), by @Aegisir 
+- **[Fix]** Fix #925 [and Importer enhancement](https://github.com/CollapseLauncher/Collapse/commit/a879660e3296f47e5791393ddc851c214016364f), by @neon-nyan 
+- **[Imp]** [Unify tray menus with WinUI on Windows 10 and 11](https://github.com/CollapseLauncher/Collapse/commit/27c1570c8cbe85f6a6538a35945b6462c34b621a), by @Aegisir 
+- **[New][Hi3CacheUpdate]** [Reduce Cache Update size by using patch whenever possible](https://github.com/CollapseLauncher/Collapse/commit/32bfb622db4fb720fe506fea6c44064a57027b2a), by @neon-nyan 
+- **[Fix][Hi3GameRepair]** [Fix Game Repair went broken due to DaftarPustakaV3's wrong pre-seed value on non-AOT build](https://github.com/CollapseLauncher/Collapse/commit/b362886f7908158549baecf202772d9c8a2b5b89)
+
+**Full Changelog**: https://github.com/CollapseLauncher/Collapse/compare/CL-v1.84.8-pre...CL-v1.84.10-pre
+
 # Preview 1.84.8 (Codename: Columbina) - What's new?
 ## **[Fix]** Stutters While Switching Image/Video Backgrounds, by @neon-nyan
 The presenter frame of the Image and Video Background previously stutters while transitioning from the previous to the current one, noticeable especially on high-refresh rate monitors. This issue should be fixed now and the fade transitions should be a lot smoother.
