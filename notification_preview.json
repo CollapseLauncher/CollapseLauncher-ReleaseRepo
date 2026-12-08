@@ -141,7 +141,7 @@
         {
             "MsgId": 13000001,
             "IsDisposable": true,
-            "Severity": "Information",
+            "Severity": "Informational",
             "IsForceShowNotificationPanel": true,
             "RegionProfile": "HBRGlobal",
             "Title": "[EN] Annoucement Regarding the Passing of the Creator, Jun Maeda",
