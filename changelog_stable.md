@@ -1,5 +1,33 @@
 ![UpdateIsAvailable-Campaign-Columbina](https://github.com/user-attachments/assets/e7043018-4d49-48f2-adf1-3c846fd3c3e4)
 
+# Stable 1.84.11 (Codename: Columbina) - What's new?
+- **[Fix][ZZZ Game Repair]** [Fix repair failing on files listed by both manifests](https://github.com/CollapseLauncher/Collapse/commit/d9a26984af8cd9a331ea24755c794a5bb67be884), by @shatyuka
+- **[Imp][ZZZ]** [Decouple log tail watcher and Watch for the game engine logs](https://github.com/CollapseLauncher/Collapse/commit/4f470105e5c85eab9e00a90b1ed1bb1ca3616cf9), by @neon-nyan 
+- **[Imp]** [Allow the game to bring its window to the front when run under explorer](https://github.com/CollapseLauncher/Collapse/commit/d3569077c4dc0f28b12655906a65d4b259d31b02), by @shatyuka 
+- **[Imp]** Improves font rendering for Chinese Characters, by @shatyuka 
+  - [Apply the launcher language to text rendering](https://github.com/CollapseLauncher/Collapse/commit/0217003955a44cf98416531a3435ce8382ce10fd)
+  - [Compress punctuation only for Chinese](https://github.com/CollapseLauncher/Collapse/commit/557216263a79475799f3a8742800608018f05fdb)
+- **[Imp][Docs]** Documentation improvements, by @alphan3231 
+  - [docs: add accessible names for download links and UI overview](https://github.com/CollapseLauncher/Collapse/commit/ebedceb4d287342ba745bf53cfc69ac82941204b)
+  - [docs: fix ZstdNet repository and license links](https://github.com/CollapseLauncher/Collapse/commit/e06122fd6e94249f5613110b9811156c80b4db7d)
+  - [docs: explain submodule setup for existing clones](https://github.com/CollapseLauncher/Collapse/commit/75d094955541c65162c96ab3d090dcf16fca3cfe)
+- **[Imp]** Update Hi3Helper.Throttle Service to V2 Spec, by @neon-nyan 
+- **[Fix/Imp]** Statically Linked Hi3Helper.Throttle to fix False-Positive detection by Microsoft Defender, by @neon-nyan
+- **[Imp][DBHandler]** [Normalize database URL scheme to avoid Unsupported scheme](https://github.com/CollapseLauncher/Collapse/commit/6e2b5fd952cd28b12487f7e0603fc17482923094), by @shatyuka 
+- **[Imp][SteamTool]** Steam Library Reader Improvements, by @shatyuka 
+  - [Remove appinfo.vdf parsing that crashes on a missing Steam cache](https://github.com/CollapseLauncher/Collapse/commit/c418e7d940c2b383f3c644d8b336958098e21915)
+  - [Replace line-based regex parsing with a text KeyValues parser](https://github.com/CollapseLauncher/Collapse/commit/d050c883c5455c248ba3f3d48c9870287aa6f6d4)
+  - [Drop the reference comment for the removed regex parsing](https://github.com/CollapseLauncher/Collapse/commit/e1e20df6edf6f685992988f34556a17f48939be6)
+- **[Fix][Logger]** [Fix console allocation failing when the process is already attached](https://github.com/CollapseLauncher/Collapse/commit/8490c24f88198c8c8abe6e62ee0e5395286b462c), by @shatyuka 
+- **[Fix/Imp]** Minor UI Improvements and Fixes, by @neon-nyan 
+  - [Fix text wrapping on Homepage QR Frame](https://github.com/CollapseLauncher/Collapse/commit/574d6afe99681a512778471ab27076a2d6a53460)
+  - [Cache Carousel Images](https://github.com/CollapseLauncher/Collapse/commit/8a77b53d90a0a54e51ec1a7a3fe98f0a08aa2c50)
+  - [Fix Plugin-based Games Install routines updates the UI too frequent, causing UI to hang](https://github.com/CollapseLauncher/Collapse/commit/ef6d299f7455c316ca143c9d4c7b730233bf01b8)
+- **[Fix]** [Fix WebView2 user data got reset](https://github.com/CollapseLauncher/Collapse/commit/2da15e45d8d198fd304a8fba509c6d8636528efb), by @neon-nyan 
+- **[Imp]** [Adding Discord Presence ID for upcoming HoYoverse/miHoYo games](https://github.com/CollapseLauncher/Collapse/pull/946/commits/d0a1419327cfd26fdbfd86088ab9c457d92d7320), by @neon-nyan 
+
+**Full Changelog**: https://github.com/CollapseLauncher/Collapse/compare/CL-v1.84.10...CL-v1.84.11
+
 # Stable 1.84.10 (Codename: Columbina) - What's new?
 ## **[New]** Adding Support for New Title: Petit Planet
 We welcomed HoYo's new "Cozy galactic Life Simulation" game called Petit Planet, released on December 4th 2026. You can now download and play this game through Collapse Launcher.
